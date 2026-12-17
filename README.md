@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0575-distribute-candies](https://github.com/mukundakrishnateja/Leetcode/tree/master/0575-distribute-candies) |
 | [0735-asteroid-collision](https://github.com/mukundakrishnateja/Leetcode/tree/master/0735-asteroid-collision) |
 ## Stack
 |  |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0575-distribute-candies](https://github.com/mukundakrishnateja/Leetcode/tree/master/0575-distribute-candies) |
 ## Sorting
 |  |
 | ------- |
