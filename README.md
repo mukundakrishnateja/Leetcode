@@ -18,10 +18,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/mukundakrishnateja/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/mukundakrishnateja/Leetcode/tree/master/0575-distribute-candies) |
 ## Sorting
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+## String
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/mukundakrishnateja/Leetcode/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
