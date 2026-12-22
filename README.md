@@ -20,19 +20,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0205-isomorphic-strings](https://github.com/mukundakrishnateja/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0383-ransom-note](https://github.com/mukundakrishnateja/Leetcode/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/mukundakrishnateja/Leetcode/tree/master/0575-distribute-candies) |
 ## Sorting
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 ## String
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/mukundakrishnateja/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0383-ransom-note](https://github.com/mukundakrishnateja/Leetcode/tree/master/0383-ransom-note) |
+| [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/mukundakrishnateja/Leetcode/tree/master/0383-ransom-note) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
 <!---LeetCode Topics End-->
