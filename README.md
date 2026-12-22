@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/mukundakrishnateja/Leetcode/tree/master/0575-distribute-candies) |
 | [0735-asteroid-collision](https://github.com/mukundakrishnateja/Leetcode/tree/master/0735-asteroid-collision) |
+| [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
 ## Stack
 |  |
 | ------- |
@@ -24,11 +25,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/mukundakrishnateja/Leetcode/tree/master/0575-distribute-candies) |
 | [0771-jewels-and-stones](https://github.com/mukundakrishnateja/Leetcode/tree/master/0771-jewels-and-stones) |
+| [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
 ## Sorting
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
 ## String
 |  |
 | ------- |
@@ -44,4 +47,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
+## Counting Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
+## Bubble Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
