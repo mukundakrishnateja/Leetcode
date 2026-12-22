@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/mukundakrishnateja/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0290-word-pattern](https://github.com/mukundakrishnateja/Leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/mukundakrishnateja/Leetcode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/mukundakrishnateja/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0290-word-pattern](https://github.com/mukundakrishnateja/Leetcode/tree/master/0290-word-pattern) |
 | [0383-ransom-note](https://github.com/mukundakrishnateja/Leetcode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/mukundakrishnateja/Leetcode/tree/master/0771-jewels-and-stones) |
