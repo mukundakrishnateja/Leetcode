@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/mukundakrishnateja/Leetcode/tree/master/0575-distribute-candies) |
 | [0735-asteroid-collision](https://github.com/mukundakrishnateja/Leetcode/tree/master/0735-asteroid-collision) |
 | [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
+| [1512-number-of-good-pairs](https://github.com/mukundakrishnateja/Leetcode/tree/master/1512-number-of-good-pairs) |
 ## Stack
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/mukundakrishnateja/Leetcode/tree/master/0575-distribute-candies) |
 | [0771-jewels-and-stones](https://github.com/mukundakrishnateja/Leetcode/tree/master/0771-jewels-and-stones) |
 | [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
+| [1512-number-of-good-pairs](https://github.com/mukundakrishnateja/Leetcode/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/mukundakrishnateja/Leetcode/tree/master/0383-ransom-note) |
+| [1512-number-of-good-pairs](https://github.com/mukundakrishnateja/Leetcode/tree/master/1512-number-of-good-pairs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -61,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
+## Math
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/mukundakrishnateja/Leetcode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
