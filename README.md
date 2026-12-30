@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/mukundakrishnateja/Leetcode/tree/master/0735-asteroid-collision) |
 | [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
 | [1512-number-of-good-pairs](https://github.com/mukundakrishnateja/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Stack
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/mukundakrishnateja/Leetcode/tree/master/0771-jewels-and-stones) |
 | [1122-relative-sort-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/1122-relative-sort-array) |
 | [1512-number-of-good-pairs](https://github.com/mukundakrishnateja/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -43,11 +45,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/mukundakrishnateja/Leetcode/tree/master/0383-ransom-note) |
 | [0389-find-the-difference](https://github.com/mukundakrishnateja/Leetcode/tree/master/0389-find-the-difference) |
 | [0771-jewels-and-stones](https://github.com/mukundakrishnateja/Leetcode/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
 | ------- |
 | [0383-ransom-note](https://github.com/mukundakrishnateja/Leetcode/tree/master/0383-ransom-note) |
 | [1512-number-of-good-pairs](https://github.com/mukundakrishnateja/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mukundakrishnateja/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
